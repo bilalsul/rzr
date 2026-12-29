@@ -37,4 +37,4 @@ These settings control the editor and file-reading experience; the main navigati
 
 RZR supports 14 interface languages: English, Italian, French, German, Arabic, Spanish, Portuguese, Turkish, Chinese (Simplified & Traditional), Japanese, Korean and Russian. The app detects your device language and falls back to English when the language is not supported. Please update/support your language [here](https://github.com/bilalsul/rzr/blob/HEAD/CONTRIBUTING.md#translations).
 
-For any questions, contact me at [bilalsul@disroot.org](mailto:bilalsul@disroot.org)
+For any questions, contact me at [bilalsul@proton.me](mailto:bilalsul@proton.me)

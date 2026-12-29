@@ -4,7 +4,9 @@ I earn 0$ for my contributions. Please support me and make donation via one of t
 
 ### Bank Transfer
 
-[![Bank Transfer](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://bilalsul.github.io/blog/2026/09/17/support-me-through-bank-transfer.html)
+[![Bank Transfer](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://bilalsul.github.io/2026/09/25/support-my-work/)
+
+Email me at bilalsul@proton.me for bank info
 
 ### Bitcoin
 

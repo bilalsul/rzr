@@ -28,4 +28,4 @@ Welcome to the RZR User Guide.
 
 Please help us translate the app to your language [here](https://github.com/bilalsul/rzr/blob/develop-live/CONTRIBUTING.md#translations).
 
-For any questions, contact me at [bilalsul@disroot.org](mailto:bilalsul@disroot.org)
+For any questions, contact me at [bilalsul@proton.me](mailto:bilalsul@proton.me)

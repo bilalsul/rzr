@@ -6,4 +6,4 @@ RZR uses the INTERNET permission only to download repository archives (`.zip` fi
 
 All the imported repositories are processed in the App Sandbox on your device and can be read offline. The app does not send your files, your reading history, or any other data to remote servers.
 
-For any questions, contact me at [bilalsul@disroot.org](mailto:bilalsul@disroot.org)
+For any questions, contact me at [bilalsul@proton.me](mailto:bilalsul@proton.me)

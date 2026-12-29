@@ -33,4 +33,4 @@ RZR uses a plugins system for supported settings such as the file explorer, mark
 RZR is available in 14 languages, including English, Italian, French, German, Arabic, Spanish, Portuguese, Turkish, Chinese (Simplified & Traditional), Japanese, Korean and Russian. Please Update/Support your language [here](https://github.com/bilalsul/rzr/blob/HEAD/CONTRIBUTING.md#translations).
 <br/><br/>
 
-For any questions, contact me at [bilalsul@disroot.org](mailto:bilalsul@disroot.org)
+For any questions, contact me at [bilalsul@proton.me](mailto:bilalsul@proton.me)
